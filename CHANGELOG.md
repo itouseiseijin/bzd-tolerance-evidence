@@ -1,5 +1,11 @@
 # 更新记录 / Changelog
 
+## 0.2.0 · 2026-12-20
+
+加入 E06，按研究阶段评估所有具有 NMDA 受体拮抗作用的药物。加入 E05，讨论 DXM、NMDA 拮抗与耐受形成和逆转的区别。扩展月度检索。
+
+Added E06 covering NMDA antagonists across stages of tolerance. Added E05 on DXM and NMDA antagonism, distinguishing prevention from reversal. Expanded monthly monitoring.
+
 ## 0.1.0 · 2026-12-20
 
 纳入直接短期试验 E01、减药安全指南 E02、用于区分停药结局的 E03 及解释效应差异的 E04。建立月度检索和双语检查。

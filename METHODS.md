@@ -10,6 +10,12 @@ The initial targeted PubMed and PMC search covered short-term tolerance, mechani
 
 On the first of each month at 03:17 UTC or by manual dispatch, the workflow searches 62 days of PubMed entry dates. The [script](scripts/watch.mjs) defines the query. Review the run summary, deduplicate by PMID across runs and follow the full search link for results beyond 100. Inspect logs and retry failures. Quarterly, check [ASAM](https://www.asam.org/quality-care/clinical-guidelines/benzodiazepine-tapering) separately and verify scheduling remains enabled.
 
+## NMDA 受体拮抗剂 / NMDA antagonists
+
+按受体、主题词和药名并行检索。名称仅用于增加召回，未列名的药物也可纳入。逐项核实受体药理、物种、耐受阶段和急性作用消退后的随访。每季度复核新药名及引文，补查未被索引的研究。检索不能保证穷尽。
+
+Search receptor terms, subject headings and drug names together. Names supplement retrieval without restricting eligibility. Verify receptor pharmacology, species, tolerance stage and follow-up beyond acute effects. Review new names and citations quarterly for indexing gaps. Coverage is not exhaustive.
+
 ## 筛选 / Screening
 
 1. 按人群、既往暴露、对照、结局、随访和不良事件提取资料。Record population, prior exposure, comparator, endpoints, follow-up and harms.

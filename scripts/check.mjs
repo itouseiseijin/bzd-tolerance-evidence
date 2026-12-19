@@ -9,7 +9,7 @@ for (const part of read('EVIDENCE.md').split(/^## /m).slice(1)) {
   seen.add(id)
   assert(/https:\/\//.test(part) && /[一-龥]{6}/.test(part) && /[A-Za-z ]{45}/.test(part),id)
 }
-assert(seen.size >= 4)
+assert(seen.size >= 6 && seen.has('E05') && seen.has('E06'))
 for (const file of readdirSync('.').filter(f=>f.endsWith('.md'))) {
   for (const [,path,anchor] of read(file).matchAll(/\]\(([^)#]+)(?:#([^)]+))?\)/g)) {
     if (path.startsWith('https://')) continue

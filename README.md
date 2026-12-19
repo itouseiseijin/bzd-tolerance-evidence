@@ -19,6 +19,8 @@
 | 氟马西尼能恢复药效吗？ Can flumazenil restore response? | [E01](EVIDENCE.md#e01) · [E02](EVIDENCE.md#e02) |
 | 减量配合心理治疗能说明什么？ What does therapy alongside tapering achieve? | [E03](EVIDENCE.md#e03) |
 | 助眠效果变弱意味着其他作用也变弱吗？ Does reduced sedation imply reduced effects across the board? | [E04](EVIDENCE.md#e04) |
+| NMDA 受体拮抗剂对耐受形成、表现和持续逆转有何影响？ How do NMDA antagonists affect development, expression and sustained reversal? | [E06](EVIDENCE.md#e06) · 动物研究 / Animal studies |
+| 右美沙芬（DXM）拮抗 NMDA 受体能逆转既有耐受吗？ Could NMDA blockade by DXM reverse established tolerance? | [E05](EVIDENCE.md#e05) · 机制假说 / Hypothesis |
 
 耐受指相近暴露下某一特定效应随重复使用减弱。身体依赖可表现为减量时出现戒断症状。仅凭睡眠变差，难以区分耐受、原有失眠复发和减量后的反跳。记录症状出现时间、近期用药变化及白天功能，供就诊讨论。
 

@@ -42,6 +42,53 @@ In older adults with chronic insomnia, a randomized trial found more complete di
 
 Tolerance may develop differently for sedation, anxiety relief and seizure control. The review discusses GABA-A receptor subtypes and multiple adaptive mechanisms. A single receptor measure cannot predict an individual's recovery date. Extract each effect and follow-up interval separately.
 
+## E06
+
+**NMDA 受体拮抗剂能否逆转苯二氮卓类耐受？ / Can NMDA receptor antagonists reverse benzodiazepine tolerance?**
+
+**研究范围 / Scope**　凡有药理证据支持 NMDA 受体拮抗作用的药物均可纳入，包括多靶点药物、活性代谢物和研究化合物。下列是已有线索，名单开放。每种药物单独评价。本次选编尚无人体对照证据证明这类干预能持续逆转已形成的耐受。
+
+Any agent with evidence of NMDA receptor antagonism is eligible, including multi-target drugs, active metabolites and research compounds. The examples below are an open list. Assess each agent independently. This collection contains no controlled human evidence establishing sustained reversal of existing tolerance by these agents.
+
+| 研究阶段 / Stage | 证据与局限 / Findings and limits |
+| --- | --- |
+| 形成 / Development | [Khanna et al., 1997](https://pubmed.ncbi.nlm.nih.gov/8971413/) 在大鼠中，氯胺酮和 MK-801 在特定条件下阻止了利眠宁快速耐受的形成。 In rats, ketamine and MK-801 prevented rapid tolerance to chlordiazepoxide under specific conditions. |
+| 表现 / Expression | [Talarek et al., 2016](https://pubmed.ncbi.nlm.nih.gov/26723839/) 在小鼠地西泮运动协调实验中，氯胺酮减弱了耐受的表现，未阻止其形成。美金刚对两阶段均有影响，结果随测试条件而异。 In mouse tests of diazepam-induced motor impairment, ketamine reduced tolerance expression without preventing development. Memantine affected both stages depending on test conditions. |
+| 持续逆转 / Sustained reversal | 需在干预的急性作用消退后仍能观察到同一药效恢复。上述实验未确立人类长期抗焦虑或助眠作用恢复。 Recovery of the same effect must persist beyond acute drug effects. These experiments do not establish lasting recovery of anxiety relief or sleep benefit in humans. |
+
+**如何解读？ / Interpretation**　小鼠对运动损害的耐受减弱，意味着运动协调可能受到更大影响。不能据此推断治疗获益增加。两项实验所用动物、苯二氮卓类药物和观察指标都不同，不能据此给拮抗剂排名。
+
+Reduced tolerance to motor impairment can mean worse coordination. It does not establish greater therapeutic benefit. Different species, benzodiazepines and outcomes preclude ranking these agents across the two experiments.
+
+**后续追踪 / Further screening**　[DXM 与右啡烷](#e05)单列讨论。[金刚烷胺等](https://pubmed.ncbi.nlm.nih.gov/34151816/)按药理线索追踪。仅有受体活性不足以推荐用药，请勿自行联用这些药物测试耐受。
+
+[DXM and dextrorphan](#e05) have a dedicated discussion. [Amantadine and others](https://pubmed.ncbi.nlm.nih.gov/34151816/) are tracked as pharmacological leads. Receptor activity alone cannot justify treatment. Do not combine drugs to test tolerance yourself.
+
+## E05
+
+**右美沙芬（DXM）拮抗 NMDA 受体，能否逆转已形成的耐受？ / Could NMDA receptor antagonism by dextromethorphan (DXM) reverse established tolerance?**
+
+**讨论中的假说 / Research hypothesis** · 本次检索未找到直接证明 DXM 可逆转人类已形成的苯二氮卓类耐受的临床试验。This search identified no clinical trial directly demonstrating that DXM reverses established benzodiazepine tolerance in humans.
+
+### 为什么讨论这个机制？ / Why consider this mechanism?
+
+如果 NMDA 受体参与重复用药时的神经适应，阻断这一信号可能影响耐受的形成。但已形成的适应是否仍依赖同一信号，是另一个需要验证的问题。
+
+If NMDA signaling contributes to adaptation during repeated exposure, blocking it might alter how tolerance develops. Whether the same signaling is needed to maintain an established adaptation remains an open question.
+
+| 证据 / Evidence | 能说明什么 / Interpretation |
+| --- | --- |
+| [Khanna et al., 1997 · PMID 8971413](https://pubmed.ncbi.nlm.nih.gov/8971413/) | 大鼠实验中，MK-801 和氯胺酮在特定条件下阻止了氯氮䓬（利眠宁）快速耐受的形成。研究没有测试 DXM，也没有检验既有耐受的逆转。 In rats, MK-801 and ketamine prevented rapid tolerance to chlordiazepoxide under certain conditions. The study tested neither DXM nor reversal of established tolerance. |
+| [Taylor et al., 2016 · PMID 27139517](https://pubmed.ncbi.nlm.nih.gov/27139517/) | DXM 能阻断 NMDA 受体，也作用于其他靶点。其活性代谢物右啡烷（DXO）也需纳入解释。仅凭观察到的行为变化，难以确定是哪种机制起作用。 DXM blocks NMDA receptors and acts at other targets. Its active metabolite dextrorphan (DXO) also matters. A behavioral change alone cannot identify the mechanism. |
+
+### 怎样的证据会改变判断？ / What evidence would change the assessment?
+
+优先关注干预前已确认耐受的人体对照研究。研究需比较相近药物暴露下同一项药效，区分短暂叠加作用和持续恢复，并分别报告镇静、抗焦虑等结局。阿片类耐受或戒断症状改善不能替代上述终点。
+
+Prioritize controlled human studies documenting tolerance before intervention. Look for the same drug effect at comparable exposure, distinguish transient additive effects from sustained recovery and assess sedation and anxiety relief separately. Findings on opioid tolerance or withdrawal relief cannot answer this question.
+
+> **安全提示 / Safety**　请勿自行使用 DXM 测试耐受逆转。与某些抗抑郁药合用可能引发血清素综合征。Do not self-test DXM for tolerance reversal. Combining it with serotonergic antidepressants carries a risk of serotonin syndrome. [Medsafe, 2022](https://medsafe.govt.nz/profs/PUArticles/September2022/Opioids-and-serotonergic%20medicines-risk-of-serotonin-syndrome.html)
+
 ## 待解问题 / Open questions
 
 优先寻找长期使用者的对照研究，比较相近药物暴露下同一效应随时间的变化，并检查研究是否控制原病波动、戒断症状及合并用药。

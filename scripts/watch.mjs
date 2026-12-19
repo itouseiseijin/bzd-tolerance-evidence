@@ -1,5 +1,5 @@
 import {appendFileSync} from 'node:fs'
-const term = '(benzodiazepin*[tiab] OR diazepam[tiab] OR lorazepam[tiab] OR alprazolam[tiab] OR clonazepam[tiab]) AND (tolerance[tiab] OR resensiti*[tiab] OR flumazenil[tiab] OR tapering[tiab])'
+const term = '("Benzodiazepines"[Mesh] OR benzodiazepin*[tiab] OR diazepam[tiab] OR lorazepam[tiab] OR alprazolam[tiab] OR clonazepam[tiab] OR chlordiazepoxide[tiab] OR midazolam[tiab]) AND (tolerance[tiab] OR resensiti*[tiab] OR flumazenil[tiab] OR tapering[tiab] OR ((dextromethorphan[tiab] OR dextrorphan[tiab] OR DXM[tiab] OR NMDA[tiab] OR NMDAR*[tiab] OR "Excitatory Amino Acid Antagonists"[Mesh] OR "N-Methylaspartate/antagonists and inhibitors"[Mesh] OR ketamine[tiab] OR esketamine[tiab] OR memantine[tiab] OR amantadine[tiab] OR dizocilpine[tiab] OR MK-801[tiab] OR "nitrous oxide"[tiab]) AND (adaptation[tiab] OR sensitization[tiab] OR withdrawal[tiab] OR plasticity[tiab] OR desensitization[tiab])))'
 const params = new URLSearchParams({db:'pubmed',term,datetype:'edat',reldate:'62',retmode:'json',retmax:'100'})
 const res = await fetch('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?'+params,{signal:AbortSignal.timeout(30000)})
 if (!res.ok) throw Error(String(res.status))
