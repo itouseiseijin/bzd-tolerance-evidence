@@ -1,0 +1,4 @@
+- [ ] 中英文一致 / Both languages agree
+- [ ] 核对来源、结局和风险 / Sources, endpoints and risks verified
+- [ ] 已更新记录及利益冲突声明 / Log updated and conflicts disclosed
+- [ ] 无个人资料 / No personal data

@@ -1,2 +1,27 @@
-# bzd-tolerance-evidence
-Can benzodiazepine tolerance be reversed? 
+# 苯二氮卓类药物耐受能否逆转？
+# Can benzodiazepine tolerance be reversed?
+
+[中文证据与 English evidence](EVIDENCE.md) · [检索方法 / Methods](METHODS.md) · [参与维护 / Contribute](CONTRIBUTING.md) · [更新 / Changes](CHANGELOG.md)
+
+**简答**　本项目收录的人体研究尚不能确定哪种方法能安全、可靠地恢复长期用药者对同一药物的反应，也没有给出通用的恢复时间。停药成功、戒断减轻和原来剂量重新有效，是三个不同的问题。
+
+**Short answer**　The human studies collected here do not establish a safe, reliable way to restore response to the same drug after long-term use or a universal recovery time. Successful discontinuation, less withdrawal and restored drug response are separate outcomes.
+
+> [!WARNING]
+> 规律使用后可能出现身体依赖。突然停药或过快减量可能引起癫痫发作等严重反应。请与处方医生讨论调整，切勿自行停药再服来测试耐受。发生抽搐或严重意识混乱时立即寻求急救。[联合指南](https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/)
+>
+> Regular use can lead to physical dependence. Abrupt cessation or rapid reductions can cause severe withdrawal, including seizures. Discuss changes with your prescriber. Do not stop and restart to test tolerance. Seek emergency care for seizures or severe confusion. [Joint guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/)
+
+## 从问题开始 / Start with a question
+
+| 问题 / Question | 读哪条 / Start here |
+| --- | --- |
+| 氟马西尼能恢复药效吗？ Can flumazenil restore response? | [E01](EVIDENCE.md#e01) · [E02](EVIDENCE.md#e02) |
+| 减量配合心理治疗能说明什么？ What does therapy alongside tapering achieve? | [E03](EVIDENCE.md#e03) |
+| 助眠效果变弱意味着其他作用也变弱吗？ Does reduced sedation imply reduced effects across the board? | [E04](EVIDENCE.md#e04) |
+
+耐受指相近暴露下某一特定效应随重复使用减弱。身体依赖可表现为减量时出现戒断症状。仅凭睡眠变差，难以区分耐受、原有失眠复发和减量后的反跳。记录症状出现时间、近期用药变化及白天功能，供就诊讨论。
+
+Tolerance means a specific effect diminishes with repeated use at comparable exposure. Physical dependence may manifest as withdrawal on dose reduction. Poor sleep alone cannot distinguish tolerance from recurrent insomnia or rebound after a reduction. A timeline of symptoms, medication changes and daytime functioning can help a clinical review.
+
+**范围 / Scope**　中文与英文同步维护的文献选编，未经独立临床审稿。A bilingual, selective evidence collection without independent clinical review. [MIT License](LICENSE) covers original contributions only. 第三方文献保留原权利。

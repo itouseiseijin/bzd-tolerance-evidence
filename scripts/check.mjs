@@ -1,0 +1,20 @@
+import {readFileSync, existsSync, readdirSync} from 'node:fs'
+import assert from 'node:assert/strict'
+const read = p => readFileSync(p,'utf8')
+const seen = new Set()
+for (const part of read('EVIDENCE.md').split(/^## /m).slice(1)) {
+  const id = part.split(/\r?\n/)[0]
+  if (!id.startsWith('E')) continue
+  assert(/^E\d{2,}$/.test(id) && !seen.has(id),id)
+  seen.add(id)
+  assert(/https:\/\//.test(part) && /[一-龥]{6}/.test(part) && /[A-Za-z ]{45}/.test(part),id)
+}
+assert(seen.size >= 4)
+for (const file of readdirSync('.').filter(f=>f.endsWith('.md'))) {
+  for (const [,path,anchor] of read(file).matchAll(/\]\(([^)#]+)(?:#([^)]+))?\)/g)) {
+    if (path.startsWith('https://')) continue
+    assert(existsSync(path),path)
+    if (anchor) assert(seen.has(anchor.toUpperCase()),anchor)
+  }
+}
+console.log('Checked evidence IDs and local links:', ...seen)
