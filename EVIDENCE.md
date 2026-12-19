@@ -89,6 +89,16 @@ Prioritize controlled human studies documenting tolerance before intervention. L
 
 > **安全提示 / Safety**　请勿自行使用 DXM 测试耐受逆转。与某些抗抑郁药合用可能引发血清素综合征。Do not self-test DXM for tolerance reversal. Combining it with serotonergic antidepressants carries a risk of serotonin syndrome. [Medsafe, 2022](https://medsafe.govt.nz/profs/PUArticles/September2022/Opioids-and-serotonergic%20medicines-risk-of-serotonin-syndrome.html)
 
+## E07
+
+**临床研究如何区分减量、停药和药效恢复？ / How do studies distinguish reduction, cessation and restored response?**
+
+[2026-12-20 · 详细筛选记录 / Full screening log](SCREENING-2026-12-20.md) · 间接证据 / Indirect evidence
+
+[HYPE 试验](https://pubmed.ncbi.nlm.nih.gov/43138491/)报告结构化咨询后，更多人达到日均用量至少减半的目标。[惊恐障碍队列](https://pubmed.ncbi.nlm.nih.gov/42947594/)中，12 个月时减量或停药者占 45.0%，完全停药者占 16.0%。两项研究均未测量相近暴露下药效是否恢复。后续研究应分别记录处方、症状及药物反应。
+
+In HYPE, more patients receiving structured consultation achieved at least a 50% reduction in mean daily dose. In the panic disorder cohort, 45.0% reduced or stopped at 12 months and 16.0% stopped completely. Neither study measured recovery of response at comparable exposure. Track prescriptions, symptoms and drug response separately.
+
 ## 待解问题 / Open questions
 
 优先寻找长期使用者的对照研究，比较相近药物暴露下同一效应随时间的变化，并检查研究是否控制原病波动、戒断症状及合并用药。

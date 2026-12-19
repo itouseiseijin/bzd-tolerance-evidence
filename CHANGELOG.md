@@ -1,5 +1,11 @@
 # 更新记录 / Changelog
 
+## 0.3.0 · 2026-12-20
+
+[逐条筛选 / Screening log](SCREENING-2026-12-20.md) · 41 篇中保留 6 篇作为间接资料，新增 E07。耐受逆转结论不变。
+
+Screened 41 records and retained six for context and methods. Added E07. The conclusion on sustained reversal remains unchanged.
+
 ## 0.2.0 · 2026-12-20
 
 加入 E06，按研究阶段评估所有具有 NMDA 受体拮抗作用的药物。加入 E05，讨论 DXM、NMDA 拮抗与耐受形成和逆转的区别。扩展月度检索。

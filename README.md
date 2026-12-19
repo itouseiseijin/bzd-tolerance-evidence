@@ -12,6 +12,12 @@
 >
 > Regular use can lead to physical dependence. Abrupt cessation or rapid reductions can cause severe withdrawal, including seizures. Discuss changes with your prescriber. Do not stop and restart to test tolerance. Seek emergency care for seizures or severe confusion. [Joint guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/)
 
+## 最近筛选 / Latest screening
+
+[2026-12-20 · 41 篇逐条记录 / 41 screening decisions](SCREENING-2026-12-20.md) · 4 篇临床背景、2 篇方法学、35 篇排除。未发现直接检验持续逆转的研究。
+
+Four clinical context papers, two methods papers and 35 exclusions. None directly tested sustained reversal.
+
 ## 从问题开始 / Start with a question
 
 | 问题 / Question | 读哪条 / Start here |

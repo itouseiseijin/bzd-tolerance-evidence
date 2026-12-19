@@ -18,3 +18,14 @@ for (const file of readdirSync('.').filter(f=>f.endsWith('.md'))) {
   }
 }
 console.log('Checked evidence IDs and local links:', ...seen)
+
+const log = read('SCREENING-2026-12-20.md')
+const rows = [...log.matchAll(/^\| (\d\d) \| \[(\d+)\]\(https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/\2\/\) \| ([CMX]) \| (.+) \|\r?$/gm)]
+assert.equal(new Set(rows.map(m=>m[2])).size,41)
+rows.forEach((m,i)=>{
+  assert.equal(Number(m[1]),i+1)
+  assert(/[一-龥].* \/ [A-Za-z]/.test(m[4]),m[2])
+})
+for (const [code,total] of Object.entries({C:4,M:2,X:35}))
+  assert.equal(rows.filter(m=>m[3]===code).length,total)
+console.log('Checked 41 screening decisions')
