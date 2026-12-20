@@ -135,6 +135,32 @@ Diazepam remained measurable when sensitivity fell, leading the authors to assoc
 
 **E08–E09 核对范围 / Review scope**　两篇均依据 PubMed 摘要定向补录。样本量、对照细节、效应量、不良事件及利益冲突仍待全文核查。Both entries draw on PubMed abstracts. Sample sizes, comparator details, effect sizes, harms and conflicts of interest await full-text review.
 
+## E10
+
+**地西泮镇静耐受与 CaMKII / Diazepam sedation tolerance and CaMKII** · [Lorenz-Guertin et al., 2023 · Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC10578451/)
+
+小鼠皮层中 CaMKII α、β、δ 肽段升至对照的 1.43–1.60 倍。地西泮对突触电流的增强减弱，持续性抑制下降，谷氨酸能传递增强。质谱丰度无法直接证明催化活性升高或维持耐受需要该酶。
+
+Mouse cortical CaMKII α, β and δ peptide levels reached 1.43–1.60 times control. Diazepam potentiation of synaptic currents and tonic inhibition fell, while glutamatergic transmission rose. Proteomic abundance cannot establish catalytic activation or a causal requirement for maintenance.
+
+## E11
+
+**戒断期的突触定位 / Synaptic localization during withdrawal** · [PMID 22830051](https://pubmed.ncbi.nlm.nih.gov/22830051/)
+
+氟西泮戒断两天的大鼠海马 CA1 突触后致密区内，总 CaMKIIα 降低，Thr286 自磷酸化形式未见相应下降。与 E10 的药物、物种、脑区和阶段均不同，不能直接对比倍数。
+
+After two days of flurazepam withdrawal in rats, CA1 postsynaptic densities contained less total CaMKIIα without a corresponding decrease in the Thr286-autophosphorylated form. Drug, species, region and stage differ from E10. Avoid direct fold-change comparisons.
+
+## E12
+
+**急性耐受与脑电 / Acute tolerance and EEG** · [Barbanoj et al. · PMID 17878744](https://pubmed.ncbi.nlm.nih.gov/17878744/)
+
+24 名健康志愿者间隔 15 天完成两次阿普唑仑研究。药代动力学相近，脑电、主观和精神运动指标出现不同的急性耐受模式。研究未验证长期耐受逆转标志物。
+
+In 24 healthy volunteers studied on two occasions 15 days apart, similar alprazolam pharmacokinetics coexisted with differing acute tolerance patterns across EEG, subjective and psychomotor measures. No marker of long-term reversal was validated.
+
+E10 定向核对正文，E11–E12 核对摘要。均独立于此前 41 篇筛选。Targeted full-text checks for E10 and abstract checks for E11–E12 were separate from the 41-record screen. [CaMKII 专题 / Focus](mechanisms/CaMKII.md)
+
 ## 待解问题 / Open questions
 
 优先寻找长期使用者的对照研究，比较相近药物暴露下同一效应随时间的变化，并检查研究是否控制原病波动、戒断症状及合并用药。

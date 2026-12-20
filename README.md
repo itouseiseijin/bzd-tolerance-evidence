@@ -12,6 +12,18 @@
 >
 > Regular use can lead to physical dependence. Abrupt cessation or rapid reductions can cause severe withdrawal, including seizures. Discuss changes with your prescriber. Do not stop and restart to test tolerance. Seek emergency care for seizures or severe confusion. [Joint guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/)
 
+## 神经信号机制与可逆性 / Neural signaling and reversibility
+
+**重点 / Focus**　钙脉冲的间隔能否改变 CaMKII 响应？这种变化能否解释既有耐受的维持？模型演示第一个问题，第二个仍需实验验证。
+
+How does calcium pulse timing affect a CaMKII-like response? Can it explain persistent tolerance? The model illustrates timing sensitivity. The biological link remains open.
+
+[CaMKII 专题 / Focus](mechanisms/CaMKII.md) · [四个模块 / Mechanisms](mechanisms/README.md) · [五项假说 / Hypotheses](hypotheses/README.md) · [Python 与数学分析 / Analysis](analysis/README.md)
+
+![等面积合成输入对比 / Equal-area synthetic inputs](analysis/camkii.svg)
+
+两组输入总量相同，末次脉冲同时结束。曲线来自无量纲模拟，不能预测个人用药反应。Both inputs have equal area and end together. These dimensionless simulations cannot predict individual responses.
+
 ## 最近筛选 / Latest screening
 
 [2026-12-20 · 41 篇逐条记录 / 41 screening decisions](SCREENING-2026-12-20.md) · 4 篇临床背景、2 篇方法学、35 篇排除。未发现直接检验持续逆转的研究。

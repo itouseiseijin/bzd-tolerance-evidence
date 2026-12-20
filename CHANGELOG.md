@@ -1,5 +1,11 @@
 # 更新记录 / Changelog
 
+## 0.5.0 · 2026-12-20
+
+新增 CaMKII 专题、四个机制模块、五个假说、E10–E12、Python 模拟与测试。月度检索加入 CaMKII。既往筛选数量不变。
+
+Added a CaMKII focus, four mechanism modules, five hypotheses, E10–E12, Python simulations and tests. Monthly screening now includes CaMKII. Historical counts are unchanged.
+
 ## 0.4.0 · 2026-12-20
 
 定向补录 [E08](EVIDENCE.md#e08) 和 [E09](EVIDENCE.md#e09)，区分结合亲和力、神经元敏感性和抗惊厥作用。原筛选统计和人体证据结论不变。
