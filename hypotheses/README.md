@@ -16,6 +16,12 @@
 
 The model predicts distinct persistent states after short and long pulses only within a parameter window at matched nonzero input. Convergence during longer follow-up favors slow decay. Measure phosphorylation, catalytic activity and drug response separately.
 
+### H04 · 结合保护与信息保持 / Protection and retention
+
+[耦合模型 / Coupled model](../analysis/GluN2B.md) · 若结合保护同时提高短、长脉冲后的磷酸化水平，刺激历史的可区分度可以下降。需要在相同读取时间和分子数下比较两种分布。若分布可区分度随保护程度稳定上升，则需重新评估本模型的假设和参数。
+
+If binding protection elevates both post-pulse responses, history separation can fall. Compare distributions at matched times and counts. A consistent increase in separation with protection would warrant reassessing the assumed mechanism and parameter range.
+
 阴性结果需有足够精度与观察时间。不同物种、戒断阶段和药效不合并。A null result needs adequate precision and follow-up. Keep species, withdrawal states and effects separate.
 
 [研究框架 / Framework](../mechanisms/README.md) · [计算分析 / Computation](../analysis/README.md)

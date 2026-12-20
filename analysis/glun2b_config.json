@@ -1,0 +1,93 @@
+{
+  "version": "V 0.6.1",
+  "synthetic": true,
+  "original_model": {
+    "k": 100.0,
+    "alpha": 0.6,
+    "v": 0.25,
+    "km": 0.02,
+    "linear": false
+  },
+  "cases": {
+    "original": {
+      "sites": 0,
+      "on": 4.0,
+      "off": 0.35,
+      "residual": 0.25,
+      "turnover": 0
+    },
+    "binding_only": {
+      "sites": 0.4,
+      "on": 4.0,
+      "off": 0.35,
+      "residual": 0.25,
+      "turnover": 0
+    },
+    "turnover_only": {
+      "sites": 0,
+      "on": 4.0,
+      "off": 0.35,
+      "residual": 0.25,
+      "turnover": 0.1
+    },
+    "coupled": {
+      "sites": 0.4,
+      "on": 4.0,
+      "off": 0.35,
+      "residual": 0.25,
+      "turnover": 0.1
+    },
+    "partial_50": {
+      "sites": 0.4,
+      "on": 4.0,
+      "off": 0.35,
+      "residual": 0.5,
+      "turnover": 0.1
+    },
+    "partial_75": {
+      "sites": 0.4,
+      "on": 4.0,
+      "off": 0.35,
+      "residual": 0.75,
+      "turnover": 0.1
+    },
+    "no_protection": {
+      "sites": 0.4,
+      "on": 4.0,
+      "off": 0.35,
+      "residual": 1,
+      "turnover": 0.1
+    },
+    "fast_turnover": {
+      "sites": 0.4,
+      "on": 4.0,
+      "off": 0.35,
+      "residual": 0.25,
+      "turnover": 0.45
+    }
+  },
+  "base": 0.02,
+  "pulse": 0.15,
+  "widths": [
+    0.02,
+    0.2
+  ],
+  "times": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7,
+    10,
+    15,
+    20,
+    30,
+    40,
+    50,
+    75,
+    100,
+    150,
+    200
+  ]
+}

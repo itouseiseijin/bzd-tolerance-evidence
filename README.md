@@ -1,6 +1,8 @@
 # 苯二氮卓类药物耐受能否逆转？
 # Can benzodiazepine tolerance be reversed?
 
+**[V 0.6.1](CHANGELOG.md)** · [GluN2B 与 Thr286 双语模拟报告 / Coupled simulation](analysis/GluN2B.md)
+
 [中文证据与 English evidence](EVIDENCE.md) · [检索方法 / Methods](METHODS.md) · [参与维护 / Contribute](CONTRIBUTING.md) · [更新 / Changes](CHANGELOG.md)
 
 **简答**　本项目收录的人体研究尚不能确定哪种方法能安全、可靠地恢复长期用药者对同一药物的反应，也没有给出通用的恢复时间。停药成功、戒断减轻和原来剂量重新有效，是三个不同的问题。
@@ -11,6 +13,14 @@
 > 规律使用后可能出现身体依赖。突然停药或过快减量可能引起癫痫发作等严重反应。请与处方医生讨论调整，切勿自行停药再服来测试耐受。发生抽搐或严重意识混乱时立即寻求急救。[联合指南](https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/)
 >
 > Regular use can lead to physical dependence. Abrupt cessation or rapid reductions can cause severe withdrawal, including seizures. Discuss changes with your prescriber. Do not stop and restart to test tolerance. Seek emergency care for seizures or severe confusion. [Joint guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/)
+
+## 高磷酸化能保留刺激历史吗？ / Can high phosphorylation retain pulse history?
+
+加入 GluN2B 结合保护和蛋白质周转后，确定性模型在部分参数下仍有两个稳定点。有限分子数模型中，短、长脉冲后的磷酸化水平可以同时维持在高位，两种刺激历史却逐渐无法区分。这些模拟没有验证人体耐受机制。
+
+With GluN2B protection and protein turnover, two deterministic stable states coexist under selected conditions. In finite populations, high phosphorylation can persist while short and long pulse histories become indistinguishable. These simulations do not establish human tolerance mechanisms.
+
+[报告与方程 / Report](analysis/GluN2B.md) · [双语图 / Figure](analysis/glun2b.png) · [Python](analysis/glun2b.py) · [时序数据 / Data](analysis/glun2b_memory.csv) · [证据 / Sources](EVIDENCE.md#e14)
 
 ## Thr286 双稳态与分子记忆 / Thr286 bistability and molecular memory
 

@@ -6,12 +6,20 @@
 python -m pip install -r requirements.txt
 python analysis/camkii.py
 python analysis/demo.py --seed 42
+python analysis/thr286.py
+python analysis/glun2b.py
 python -m unittest discover -s analysis -v
 ~~~
 
-输出写入 results/，可用 --out 指定其他目录。两个脚本都会替换同名结果。模拟使用无量纲参数，频谱示例使用合成波形。没有患者数据、剂量转换或人体恢复时间预测。
+输出写入 results/，可用 --out 指定其他目录。脚本会替换同名结果。模拟使用无量纲参数，频谱示例使用合成波形。没有患者数据、剂量转换或人体恢复时间预测。
 
 Files under results/ are overwritten on rerun. Pass --out to use a different directory. All signals are synthetic. No patient data, dose conversion or clinical recovery estimates are involved.
+
+## V 0.6.1 · GluN2B 结合与周转 / GluN2B binding and turnover
+
+[报告 / Report](GluN2B.md) · [代码 / Code](glun2b.py) · [参数 / Configuration](glun2b_config.json) · [测试 / Tests](test_glun2b.py)
+
+在上一版自磷酸化模型上，比较连续浓度与有限分子数，直接求解概率分布。The extension compares deterministic concentrations with full finite-state probability distributions.
 
 ## Thr286 · 双稳态检验 / Bistability test
 

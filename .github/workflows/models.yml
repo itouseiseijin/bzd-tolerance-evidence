@@ -19,6 +19,7 @@ jobs:
       - run: python analysis/demo.py
       - run: python analysis/camkii.py
       - run: python analysis/thr286.py
+      - run: python analysis/glun2b.py
       - uses: actions/upload-artifact@v4
         with:
           name: synthetic-results

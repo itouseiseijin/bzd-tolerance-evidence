@@ -1,5 +1,11 @@
 # 更新记录 / Changelog
 
+## V 0.6.1 · 2026-12-21
+
+新增 [GluN2B–Thr286 耦合与周转模拟](analysis/GluN2B.md)、有限分子数概率分布、结合保护对照、E14 及回归测试。保留 V 0.6.0 的模型和筛选记录，临床结论不变。
+
+Added the [GluN2B–Thr286 turnover simulation](analysis/GluN2B.md), finite-population distributions, protection controls, E14 and regression tests. Earlier model outputs, screening counts and clinical conclusions are unchanged.
+
 ## 0.6.0 · 2026-12-20
 
 新增 [Thr286 自磷酸化与 PP1 模型](analysis/Thr286.md)、稳定点与脉冲阈值计算、慢衰减对照、参数扫描、旧脉冲重放及 E13。保留原始活性模型。模拟未改变临床结论。

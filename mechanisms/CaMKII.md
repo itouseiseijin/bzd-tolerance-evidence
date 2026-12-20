@@ -4,6 +4,14 @@
 
 After tolerance develops, does catalytic activity or synaptic localization of CaMKII predict a persistent loss of the same drug effect? This dependence remains unproven.
 
+## V 0.6.1 · 复合物与周转 / Complex formation and turnover
+
+[耦合模型 / Coupled model](../analysis/GluN2B.md) · [证据 / Evidence](../EVIDENCE.md#e14)
+
+把磷酸化比例、结合比例和刺激历史的可区分度分别报告。结合保护使模型高稳态能承受更快的周转，也可能使短脉冲后的系统同样趋向高磷酸化。仅追踪平均活性可能遗漏这种差异。
+
+Track phosphorylation, bound fraction and history separation independently. Binding protection lets the modeled high state survive faster turnover but can also drive the short-pulse response high. Mean activity alone can miss this distinction.
+
 ## 三组实验，三个问题 / Three distinct experiments
 
 | 来源 / Source | 实际观察 / Observation | 推断边界 / Limit |

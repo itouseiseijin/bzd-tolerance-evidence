@@ -177,6 +177,21 @@ E10 定向核对正文，E11–E12 核对摘要。均独立于此前 41 篇筛�
 
 Targeted abstract review outside the 41-record screen. Molecular environments and readouts differ. In vitro hysteresis does not establish benzodiazepine tolerance. See the [bistability model](analysis/Thr286.md).
 
+## E14
+
+**GluN2B 结合、周转与历史信息 / GluN2B binding, turnover and history**
+
+| 来源 / Source | 观察与边界 / Observation and limit |
+|---|---|
+| [O’Leary et al. · PMID 21768120](https://pubmed.ncbi.nlm.nih.gov/21768120/) | Thr286 自磷酸化促进结合，其他位点修饰也可抑制结合。模型只追踪磷酸化结合池。Thr286 autophosphorylation favored binding while other modifications opposed it. The model tracks only the phosphorylated bound pool. |
+| [Cheriyan et al. · PMID 21423658](https://pubmed.ncbi.nlm.nih.gov/21423658/) | 体外 NR2B 结合减慢 pThr286 去磷酸化，为保护项提供依据。未用该文估计模型参数。NR2B binding attenuated pThr286 dephosphorylation in vitro. This motivates the protection term without calibrating it. |
+| [Miller et al. · PMID 15819604](https://pubmed.ncbi.nlm.nih.gov/15819604/) | 随机模型研究全酶数量与周转对开关稳定性的影响。本项目使用有效亚基数，两者不可直接换算。A stochastic model studied holoenzyme number and turnover. Its counts cannot be equated to our effective units. |
+| [Rumian et al. · PMID 39395168](https://pubmed.ncbi.nlm.nih.gov/39395168/) | GluN2B 结合本身可产生自主活性，且不同 LTP 阶段的需求有差异。当前模型未包括此独立通路。Binding can itself confer autonomous activity with phase-specific roles in LTP. This independent pathway is omitted here. |
+
+定向摘要核对，独立于原 41 篇筛选。这些文献没有证明苯二氮卓类耐受由该开关维持。[模型报告](analysis/GluN2B.md)使用假设参数。
+
+Targeted abstract review separate from the original 41 records. These studies do not establish maintenance of benzodiazepine tolerance by this switch. The [simulation](analysis/GluN2B.md) uses hypothetical parameters.
+
 ## 待解问题 / Open questions
 
 优先寻找长期使用者的对照研究，比较相近药物暴露下同一效应随时间的变化，并检查研究是否控制原病波动、戒断症状及合并用药。
