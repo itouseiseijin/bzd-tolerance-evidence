@@ -10,7 +10,7 @@ for (const part of read('EVIDENCE.md').split(/^## /m).slice(1)) {
   seen.add(id)
   assert(/https:\/\//.test(part) && /[一-龥]{6}/.test(part) && /[A-Za-z ]{45}/.test(part),id)
 }
-assert(seen.size >= 12 && seen.has('E05') && seen.has('E06'))
+assert(seen.size >= 13 && seen.has('E05') && seen.has('E06') && seen.has('E13'))
 for (const folder of ['.', 'analysis', 'mechanisms', 'hypotheses']) {
 for (const file of readdirSync(folder).filter(f=>f.endsWith('.md')).map(f=>resolve(folder,f))) {
   for (const [,path,anchor] of read(file).matchAll(/\]\(([^)#]+)(?:#([^)]+))?\)/g)) {

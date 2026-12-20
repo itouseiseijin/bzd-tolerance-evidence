@@ -12,6 +12,14 @@
 >
 > Regular use can lead to physical dependence. Abrupt cessation or rapid reductions can cause severe withdrawal, including seizures. Discuss changes with your prescriber. Do not stop and restart to test tolerance. Seek emergency care for seizures or severe confusion. [Joint guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/)
 
+## Thr286 双稳态与分子记忆 / Thr286 bistability and molecular memory
+
+[双语模拟报告 / Simulation report](analysis/Thr286.md) · [Python](analysis/thr286.py) · [数值结果 / Results](analysis/thr286.json)
+
+相同的非零基线下，模型可保留两种磷酸化状态。改变去磷酸化条件后只剩一个稳定点，即使短期内仍观察到高磷酸化。这个模型未验证人体耐受机制。
+
+At a fixed nonzero input the model can retain two phosphorylation states. Changing phosphatase dynamics can leave a single attractor despite a prolonged transient. The model does not establish a human tolerance mechanism.
+
 ## 神经信号机制与可逆性 / Neural signaling and reversibility
 
 **重点 / Focus**　钙脉冲的间隔能否改变 CaMKII 响应？这种变化能否解释既有耐受的维持？模型演示第一个问题，第二个仍需实验验证。

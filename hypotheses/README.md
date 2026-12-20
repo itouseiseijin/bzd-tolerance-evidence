@@ -10,6 +10,12 @@
 | **H04** | [CaMKII](../mechanisms/CaMKII.md) 局部催化活动维持突触改变。Local CaMKII catalysis maintains synaptic change. | 催化活动恢复基线后，突触及药效改变仍持续。Synaptic and drug responses remain altered after activity normalizes. |
 | H05 | 多时间尺度比单一衰减更能预测后续观测。Multiple timescales improve later prediction. | 独立序列上双指数无稳定优势，或参数无法辨识。No reproducible held-out advantage or poorly identified parameters. |
 
+### H04 · Thr286 的可证伪预测 / Testable Thr286 prediction
+
+[模型与对照 / Model and controls](../analysis/Thr286.md) · 只在限定参数区间内，输入恢复为相同的非零基线后，长短脉冲才可能产生可区分的持续状态。如果延长观察后两种历史收敛到同一状态，应优先考虑缓慢衰减。需分别测量磷酸化、激酶活性和药效。
+
+The model predicts distinct persistent states after short and long pulses only within a parameter window at matched nonzero input. Convergence during longer follow-up favors slow decay. Measure phosphorylation, catalytic activity and drug response separately.
+
 阴性结果需有足够精度与观察时间。不同物种、戒断阶段和药效不合并。A null result needs adequate precision and follow-up. Keep species, withdrawal states and effects separate.
 
 [研究框架 / Framework](../mechanisms/README.md) · [计算分析 / Computation](../analysis/README.md)

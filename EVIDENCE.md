@@ -161,6 +161,22 @@ In 24 healthy volunteers studied on two occasions 15 days apart, similar alprazo
 
 E10 定向核对正文，E11–E12 核对摘要。均独立于此前 41 篇筛选。Targeted full-text checks for E10 and abstract checks for E11–E12 were separate from the 41-record screen. [CaMKII 专题 / Focus](mechanisms/CaMKII.md)
 
+## E13
+
+**Thr286 自磷酸化能否形成记忆开关？ / Can Thr286 autophosphorylation support a memory switch?**
+
+| 证据 / Evidence | 可支持的解释 / Interpretation |
+|---|---|
+| [Rich et al. · PMID 9774470](https://pubmed.ncbi.nlm.nih.gov/9774470/) | 工程化全酶实验中，底物亚基需要结合 CaM 才能发生 Thr286 磷酸化。In engineered holoenzymes, substrate CaM binding was required for Thr286 phosphorylation. |
+| [Bradshaw et al. · PMID 12928489](https://pubmed.ncbi.nlm.nih.gov/12928489/) | 体外 CaMKII–PP1 系统的响应陡峭，钙回到基线后仍可逆。A steep in vitro CaMKII–PP1 response was reversible at basal calcium. |
+| [Urakubo et al. · PMID 24655517](https://pubmed.ncbi.nlm.nih.gov/24655517/) | 在该重构体系中仅加入 NMDA 受体来源肽段时观察到滞后，范围依赖钙和 PP1。In that preparation, hysteresis required an NMDAR-derived peptide and depended on calcium and PP1. |
+| [PMID 23931327](https://pubmed.ncbi.nlm.nih.gov/23931327/) | 随机粒子模型在静息钙水平下未发现双稳态，慢失活可造成持续表象。A stochastic particle model found no bistability at resting calcium. Slow deactivation could mimic persistence. |
+| [Chang et al. · PMID 28521133](https://pubmed.ncbi.nlm.nih.gov/28521133/) | 树突棘成像提示 Thr286 磷酸化减慢活性衰减，有助于钙脉冲整合。Spine imaging linked Thr286 phosphorylation to slower activity decay and integration of calcium pulses. |
+
+定向摘要核对，独立于 41 篇筛选。各实验的蛋白环境与读出不同，不能将体外滞后解释为苯二氮卓类耐受。详见[双稳态模型](analysis/Thr286.md)。
+
+Targeted abstract review outside the 41-record screen. Molecular environments and readouts differ. In vitro hysteresis does not establish benzodiazepine tolerance. See the [bistability model](analysis/Thr286.md).
+
 ## 待解问题 / Open questions
 
 优先寻找长期使用者的对照研究，比较相近药物暴露下同一效应随时间的变化，并检查研究是否控制原病波动、戒断症状及合并用药。

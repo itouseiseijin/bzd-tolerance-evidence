@@ -1,5 +1,11 @@
 # 更新记录 / Changelog
 
+## 0.6.0 · 2026-12-20
+
+新增 [Thr286 自磷酸化与 PP1 模型](analysis/Thr286.md)、稳定点与脉冲阈值计算、慢衰减对照、参数扫描、旧脉冲重放及 E13。保留原始活性模型。模拟未改变临床结论。
+
+Added a [Thr286 and PP1 model](analysis/Thr286.md), fixed points, switching threshold, slow transient control, parameter map, earlier pulse replay and E13. The original activity model remains available. Clinical conclusions are unchanged.
+
 ## 0.5.0 · 2026-12-20
 
 新增 CaMKII 专题、四个机制模块、五个假说、E10–E12、Python 模拟与测试。月度检索加入 CaMKII。既往筛选数量不变。

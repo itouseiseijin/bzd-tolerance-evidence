@@ -23,6 +23,18 @@ After tolerance develops, does catalytic activity or synaptic localization of Ca
 
 Verified changes in local kinase activity after tolerance has developed, with no detectable change in tolerance or its duration, would weaken the catalytic-maintenance hypothesis. Check observation windows, precision and compensatory pathways.
 
+## Thr286 自磷酸化 / Thr286 autophosphorylation
+
+[模拟报告与方程 / Report and equations](../analysis/Thr286.md) · [证据 / Evidence](../EVIDENCE.md#e13)
+
+CaM 结合使底物亚基的 Thr286 可被相邻有活性的亚基磷酸化。磷酸化供体具有一定自主活性，但新底物仍需 CaM。模型将这种反馈与 PP1 型去磷酸化结合，比较相同输入、不同历史下的稳定状态。
+
+CaM binding exposes substrate Thr286 for phosphorylation by an active neighbor. A phosphorylated donor can retain activity while the next substrate still requires CaM. We combine this feedback with PP1-like removal to compare stable states after different histories.
+
+![磷酸化保持、复位和稳定点 / Retention, reset and equilibria](../analysis/thr286.png)
+
+**模型边界 / Distinction**　下方旧模型的 A 代表抽象活性，新模型的 p 代表磷酸化比例。两者量纲均为一，但不能相互替代。The original model below tracks an abstract activity A. The extension tracks phosphorylation fraction p. These quantities are not interchangeable.
+
 ## Python 实验 / Python experiment
 
 ![等面积钙脉冲及模型响应 / Equal-area pulses and model response](../analysis/camkii.svg)

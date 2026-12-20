@@ -13,6 +13,12 @@ python -m unittest discover -s analysis -v
 
 Files under results/ are overwritten on rerun. Pass --out to use a different directory. All signals are synthetic. No patient data, dose conversion or clinical recovery estimates are involved.
 
+## Thr286 · 双稳态检验 / Bistability test
+
+运行 / Run **python analysis/thr286.py**. [双语报告 / Report](Thr286.md) · [模型 / Model](thr286.py) · [测试 / Tests](test_thr286.py)
+
+复用原有脉冲，增加显式磷酸化状态、分支求解、刺激历史对照和慢衰减检验。The extension reuses the earlier pulses and adds a phosphorylation state, equilibrium analysis, matched input histories and a slow-decay control.
+
 ## 1 · CaMKII
 
 [方程、来源和预测 / Equations, sources and predictions](../mechanisms/CaMKII.md) · [代码 / Code](camkii.py)
