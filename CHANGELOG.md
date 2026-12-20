@@ -1,5 +1,11 @@
 # 更新记录 / Changelog
 
+## 0.4.0 · 2026-12-20
+
+定向补录 [E08](EVIDENCE.md#e08) 和 [E09](EVIDENCE.md#e09)，区分结合亲和力、神经元敏感性和抗惊厥作用。原筛选统计和人体证据结论不变。
+
+Added [E08](EVIDENCE.md#e08) and [E09](EVIDENCE.md#e09) through targeted review, separating binding affinity, neuronal sensitivity and anticonvulsant action. Screening counts and conclusions on human evidence are unchanged.
+
 ## 0.3.0 · 2026-12-20
 
 [逐条筛选 / Screening log](SCREENING-2026-12-20.md) · 41 篇中保留 6 篇作为间接资料，新增 E07。耐受逆转结论不变。

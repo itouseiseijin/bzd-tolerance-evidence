@@ -18,6 +18,12 @@
 
 Four clinical context papers, two methods papers and 35 exclusions. None directly tested sustained reversal.
 
+## 从神经信号到药效 / From neural signals to drug effects
+
+为什么 GABA 结合亲和力升高，神经元反应却减弱？先读 [E09 · 1985](EVIDENCE.md#e09)，再看 [E08 · 1988](EVIDENCE.md#e08) 如何追踪大鼠神经元敏感性与抗惊厥作用的恢复。最后对照 [E01 · 1991](EVIDENCE.md#e01) 的人体试验，比较药物、暴露时间和测量指标。两篇动物研究为单独补录，未计入上述 41 篇。
+
+How can higher GABA binding affinity coexist with weaker neuronal responses? Start with [E09 · 1985](EVIDENCE.md#e09), then follow recovery of neuronal sensitivity and anticonvulsant action in rats in [E08 · 1988](EVIDENCE.md#e08). Compare the drugs, exposure periods and outcomes with the human trial in [E01 · 1991](EVIDENCE.md#e01). The two animal studies were added separately from the 41 records above.
+
 ## 从问题开始 / Start with a question
 
 | 问题 / Question | 读哪条 / Start here |

@@ -99,6 +99,42 @@ Prioritize controlled human studies documenting tolerance before intervention. L
 
 In HYPE, more patients receiving structured consultation achieved at least a 50% reduction in mean daily dose. In the panic disorder cohort, 45.0% reduced or stopped at 12 months and 16.0% stopped completely. Neither study measured recovery of response at comparable exposure. Track prescriptions, symptoms and drug response separately.
 
+## E08
+
+**地西泮抗惊厥作用的恢复 / Recovery of diazepam’s anticonvulsant effect** · 直接动物证据 / Direct animal evidence
+
+[Gonsalves & Gallager, 1988 · J Pharmacol Exp Ther · PMID 3121850](https://pubmed.ncbi.nlm.nih.gov/3121850/)
+
+研究者在长期暴露于地西泮的大鼠中，追踪已经减弱的反应能否恢复。单次给予氟马西尼（Ro 15-1788）后，在地西泮仍存在的情况下，中缝背核神经元对局部施加的 GABA 的敏感性恢复，地西泮对荷包牡丹碱诱发惊厥的保护作用也恢复。作者报告逆转现象可能持续达 7 天。
+
+The authors tracked recovery of previously diminished responses in rats chronically exposed to diazepam. After a single exposure to flumazenil (Ro 15-1788), dorsal raphe neurons regained sensitivity to locally applied GABA and diazepam again protected against bicuculline-induced seizures while still present. The authors reported that reversal appeared to last up to seven days.
+
+两项反应同时恢复，尚不能证明前者导致后者。研究未检验人的催眠耐受。对照阅读 [E01](EVIDENCE.md#e01) 的短期人体试验和 [E02](EVIDENCE.md#e02) 的安全指南。7 天是这项动物研究报告的观察结果，不能用于推算人的恢复时间。
+
+Parallel recovery leaves causality unresolved. The study did not test hypnotic tolerance in humans. Compare the short human trial in [E01](EVIDENCE.md#e01) and the safety guidance in [E02](EVIDENCE.md#e02). The seven-day observation cannot predict a human recovery timeline.
+
+## E09
+
+**地西泮长期暴露下的神经适应 / Neural adaptation during prolonged diazepam exposure** · 动物机制研究 / Animal mechanistic study
+
+[Gallager et al., 1985 · Brain Res · PMID 2994822](https://pubmed.ncbi.nlm.nih.gov/2994822/)
+
+研究者将脑内地西泮浓度维持在相对稳定的水平至少 21 天。下表区分了三个测量层次，帮助理解 [E08](EVIDENCE.md#e08) 中所说的“恢复”。
+
+The investigators maintained relatively stable brain diazepam levels for at least 21 days. Three measurements help clarify what recovered in [E08](EVIDENCE.md#e08).
+
+| 测量层次 / Level | 观察结果 / Observation |
+| --- | --- |
+| 脑组织结合实验 / Brain tissue binding | GABA 识别位点的亲和力升高。Affinity at the GABA recognition site increased. |
+| 神经元电生理 / Neuronal electrophysiology | 中缝背核神经元对微离子电泳施加的 GABA 敏感性降低。Dorsal raphe neurons became less sensitive to iontophoretically applied GABA. |
+| 整体动物 / Whole animal | 荷包牡丹碱更易诱发惊厥。Susceptibility to bicuculline-induced seizures increased. |
+
+出现低敏感性时仍能测到地西泮，因此作者将其与耐受联系起来。结合亲和力升高与神经元反应减弱可以并存。单靠结合数据无法推断神经元抑制效应的强弱。这项研究未检验逆转干预。
+
+Diazepam remained measurable when sensitivity fell, leading the authors to associate the change with tolerance. Higher binding affinity coexisted with weaker neuronal responsiveness. Binding data alone cannot establish the strength of neuronal inhibition. This study did not test a reversal intervention.
+
+**E08–E09 核对范围 / Review scope**　两篇均依据 PubMed 摘要定向补录。样本量、对照细节、效应量、不良事件及利益冲突仍待全文核查。Both entries draw on PubMed abstracts. Sample sizes, comparator details, effect sizes, harms and conflicts of interest await full-text review.
+
 ## 待解问题 / Open questions
 
 优先寻找长期使用者的对照研究，比较相近药物暴露下同一效应随时间的变化，并检查研究是否控制原病波动、戒断症状及合并用药。
